@@ -37,3 +37,6 @@ logs/
 __pycache__/
 *.pyc
 *.pyo
+
+# dependency trees - untracked by provenance gate
+third_party/
