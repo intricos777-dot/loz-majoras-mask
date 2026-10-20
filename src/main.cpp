@@ -1,3 +1,4 @@
+// Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work
 /* LOZ Majora's Mask - Twilight Elysium entry */
 #include "engine_bridge.h"
 #include "time_cycle.h"

@@ -1,3 +1,4 @@
+# Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work
 """Tests for LOZ Majora's Mask engine bridge."""
 import unittest
 from pathlib import Path

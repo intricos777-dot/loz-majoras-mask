@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work
 # Full 2 Ship 2 Harkinian (2S2H) build for Linux/macOS - Track B (recommended).
 #
 # What this does:

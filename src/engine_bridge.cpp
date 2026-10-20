@@ -1,3 +1,4 @@
+// Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work
 #include "engine_bridge.h"
 #include "time_cycle.h"
 #include "player_movement.h"

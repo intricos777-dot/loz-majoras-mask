@@ -1,3 +1,4 @@
+<!-- Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work -->
 # The Legend of Zelda: Majora's Mask — PC Build
 
 A fork-ready home for two ways to play *Majora's Mask* on modern hardware:
