@@ -3,7 +3,7 @@
 import unittest
 from pathlib import Path
 
-REPO = Path("/home/sin/Projects/loz-majoras-mask")
+REPO = Path("/home/livings/Projects/loz-majoras-mask")
 
 
 class TestMMEngineBridge(unittest.TestCase):
