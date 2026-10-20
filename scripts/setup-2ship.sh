@@ -1,5 +1,8 @@
 #!/usr/bin/env bash
 # Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work
+# Copyright (c) 2026 Living Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work
+# Licensed under Living Sin Proprietary License (LSPL-1.0)
+# See LICENSE file for details.
 # Full 2 Ship 2 Harkinian (2S2H) build for Linux/macOS - Track B (recommended).
 #
 # What this does:
