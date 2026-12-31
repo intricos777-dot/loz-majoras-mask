@@ -1,0 +1,13 @@
+{
+  "game": "loz-majoras-mask",
+  "assets": {
+    "characters": "/home/sin/Projects/loz-majoras-mask/characters",
+    "worlds": "/home/sin/Projects/loz-majoras-mask/worlds",
+    "npcs": "/home/sin/Projects/loz-majoras-mask/npcs",
+    "quests": "/home/sin/Projects/loz-majoras-mask/quests",
+    "screens": "/home/sin/Projects/loz-majoras-mask/screens"
+  },
+  "models": [],
+  "textures": [],
+  "levels": []
+}
