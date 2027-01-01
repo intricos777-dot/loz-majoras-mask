@@ -5,7 +5,7 @@
 """Smoke tests for LOZ Majora's Mask build."""
 from pathlib import Path
 
-ROOT = Path('/home/livings/Projects/loz-majoras-mask')
+ROOT = Path('/home/sin/Projects/loz-majoras-mask')
 BIN = ROOT / 'build' / 'mm'
 
 def test_mm_binary_exists():
